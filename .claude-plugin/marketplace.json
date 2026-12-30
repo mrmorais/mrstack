@@ -1,0 +1,41 @@
+{
+  "name": "mrstack",
+  "owner": {
+    "name": "Maradona Morais",
+    "url": "https://github.com/mrmorais"
+  },
+  "description": "Marketplace pessoal com as skills que uso no Claude Code.",
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "harness/pstack/claude-code"
+      },
+      "description": "Workflows rigorosos de agentes e princípios de código, por Lauren Tan.",
+      "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+      "license": "MIT",
+      "category": "engineering"
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mattpocock/skills.git"
+      },
+      "description": "Skills de engenharia do Matt Pocock: grilling, specs e tickets, TDD, code review e modelagem de domínio.",
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "category": "engineering"
+    },
+    {
+      "name": "spec-kitty",
+      "source": "./plugins/spec-kitty",
+      "description": "Desenvolvimento guiado por specs com o Spec Kitty: comandos spec-kitty.* e skills spk-*.",
+      "homepage": "https://github.com/open-kitty/spec-kitty",
+      "license": "MIT",
+      "category": "engineering"
+    }
+  ]
+}
