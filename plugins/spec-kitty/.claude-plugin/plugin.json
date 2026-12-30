@@ -1,0 +1,11 @@
+{
+  "name": "spec-kitty",
+  "displayName": "Spec Kitty",
+  "version": "3.2.7",
+  "description": "Spec-Driven Development toolkit — spec, plan, implement, review, merge.",
+  "author": {
+    "name": "Spec Kitty",
+    "url": "https://github.com/spec-kitty/spec-kitty"
+  },
+  "license": "MIT"
+}
